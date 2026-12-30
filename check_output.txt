@@ -1,0 +1,20 @@
+Line constraint: 12 positive coefficients
+Endpoint, convexity and directional constants OK
+Tail entries 15 minimum 71/400
+Corner (1/2,0) entries 35 minimum 6209553/51200000
+Corner (1/2,2/3) entries 35 minimum 24724163/43200000
+Corner (23/20,0) entries 35 minimum 863073/16000000
+Corner (23/20,2/3) entries 35 minimum 108224113/1296000000
+Slope entries 6 minimum 4743/32
+Margin left entries 7 minimum 17051399558716739/1081275024414062500
+Margin right entries 9 minimum 17051399558716739/1081275024414062500
+Total univariate coefficient entries: 177
+Box 1 all four faces OK
+Box 2 all four faces OK
+Box 3 all four faces OK
+Box 4 all four faces OK
+Box 5 all four faces OK
+Box 6 all four faces OK
+Box 7 all four faces OK
+Seven disjoint boxes: 28 faces, 252 strict sign checks
+All exact checks passed.
